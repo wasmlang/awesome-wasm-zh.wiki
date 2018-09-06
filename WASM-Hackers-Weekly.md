@@ -1,5 +1,3 @@
-# WASM Hackers周报
-
 **关注公众号(WASM Hackers/wasm-hackers) 或 QQ群:726475047**
 
 ![](https://raw.githubusercontent.com/chai2010/awesome-wasm-zh/master/weixin-wasm-hackers.jpg)
