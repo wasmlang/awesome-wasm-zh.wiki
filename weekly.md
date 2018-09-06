@@ -1,16 +1,15 @@
 # WASM Hackers周报
 
+**关注公众号(WASM Hackers/wasm-hackers) 或 QQ群:726475047**
+
+![](https://raw.githubusercontent.com/chai2010/awesome-wasm-zh/master/weixin-wasm-hackers.jpg)
+
+----
 
 ## 2018-latest
 
 - [The future of WebAssembly - A look at upcoming features and proposals](https://blog.scottlogic.com/2018/07/20/wasm-future.html)
 
-
-**关注公众号(WASM Hackers/wasm-hackers) 或 QQ群:726475047**
-
-![](weixin-wasm-hackers.jpg)
-
-----
 
 <!--
 WebAssembly dragon!
@@ -22,6 +21,7 @@ https://bellard.org/jslinux/vm.html?url=https://bellard.org/jslinux/win2k.cfg&me
 .NET UI framework
 https://www.reddit.com/r/csharp/comments/98bjdu/brave_pilots_wanted_to_take_c_wpf_where_they
 -->
+
 
 ## 2018-08-21
 
